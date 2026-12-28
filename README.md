@@ -25,8 +25,6 @@ request review, merge automation, and requirements traceability.
 | Invalid input | A non-numeric value | `Invalid ID` |
 
 ## Build and Run with Visual Studio
-## Build and Run
-
 
 
 1. Open Visual Studio.
