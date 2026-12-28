@@ -1,6 +1,7 @@
 # Library Management System
 
 
+this is a test line
 
 The Library Management System is a software engineering laboratory project for
 demonstrating GitHub issue tracking, project boards, implementation, pull
@@ -23,6 +24,7 @@ request review, merge automation, and requirements traceability.
 | Unknown book | `999` | `Book not found` |
 | Invalid input | A non-numeric value | `Invalid ID` |
 
+## Build and Run with Visual Studio
 ## Build and Run
 
 Requirements:
@@ -43,6 +45,14 @@ g++ search.cpp -o search
 ./search
 ```
 
+1. Open Visual Studio.
+2. Select **Clone a repository**.
+3. Enter `https://github.com/Mushfiq41/LibraryManagement.git`.
+4. Open the cloned repository and select `search.cpp`.
+5. Build the program with **Build → Build Solution** or `Ctrl+Shift+B`.
+6. Run it with **Debug → Start Without Debugging** or `Ctrl+F5`.
+7. Enter `101` to find the existing book or `999` to test the unknown-book
+   response.
 Enter `101` to find the existing book or `999` to test the unknown-book
 response.
 
@@ -61,4 +71,3 @@ The issue is closed and the pull request is merged into `main`.
 
 Repository collaboration is managed through GitHub repository settings.
 Pending or accepted collaborator status can be reviewed from the repository's
-Collaborators and teams page.
