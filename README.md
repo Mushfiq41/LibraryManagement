@@ -27,23 +27,7 @@ request review, merge automation, and requirements traceability.
 ## Build and Run with Visual Studio
 ## Build and Run
 
-Requirements:
 
-- A C++ compiler such as G++.
-
-### Windows
-
-```powershell
-g++ search.cpp -o search.exe
-.\search.exe
-```
-
-### Linux or macOS
-
-```bash
-g++ search.cpp -o search
-./search
-```
 
 1. Open Visual Studio.
 2. Select **Clone a repository**.
