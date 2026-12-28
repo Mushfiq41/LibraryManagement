@@ -1,7 +1,6 @@
 # Library Management System
 
 
-this is a test line
 
 The Library Management System is a software engineering laboratory project for
 demonstrating GitHub issue tracking, project boards, implementation, pull
