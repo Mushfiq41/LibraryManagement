@@ -21,28 +21,16 @@ request review, merge automation, and requirements traceability.
 | Unknown book | `999` | `Book not found` |
 | Invalid input | A non-numeric value | `Invalid ID` |
 
-## Build and Run
+## Build and Run with Visual Studio
 
-Requirements:
-
-- A C++ compiler such as G++.
-
-### Windows
-
-```powershell
-g++ search.cpp -o search.exe
-.\search.exe
-```
-
-### Linux or macOS
-
-```bash
-g++ search.cpp -o search
-./search
-```
-
-Enter `101` to find the existing book or `999` to test the unknown-book
-response.
+1. Open Visual Studio.
+2. Select **Clone a repository**.
+3. Enter `https://github.com/Mushfiq41/LibraryManagement.git`.
+4. Open the cloned repository and select `search.cpp`.
+5. Build the program with **Build → Build Solution** or `Ctrl+Shift+B`.
+6. Run it with **Debug → Start Without Debugging** or `Ctrl+F5`.
+7. Enter `101` to find the existing book or `999` to test the unknown-book
+   response.
 
 ## GitHub Workflow
 
